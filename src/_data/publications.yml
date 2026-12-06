@@ -85,7 +85,7 @@
 
 - title: "The Multi-Compartment Hg Modeling and Analysis Project (MCHgMAP): Mercury Modeling to Support International Environmental Policy"
   citation: "A. Dastoor, H. Angot, J. Bieser, F. Brocza, B. Edwards, A. Feinberg, X. Feng, B. Geyman, C. Gournia, Y. He, I. M. Hedgecock, I. Ilyin, J. Kirk, C.-J. Lin, I. Lehnherr, R. Mason, D. McLagan, M. Muntean, P. Rafaj, E. M. Roy, A. Ryjkov, N. E. Selin, F. De Simone, A. L. Soerensen, F. Steenhuisen, O. Travnikov, S. Wang, X. Wang, S. Wilson, R. Wu, Q. Wu, Y. Zhang, J. Zhou, W. Zhu, and S. Zolkos. 2025. Geoscientific Model Development 18(9), 2747–2860."
-  not_members: ["Y. Zhang"]   # same-named outside co-author
+  not_members: ["Y. Zhang", "H. Angot", "A. Feinberg"]   # Y. Zhang: same-named outside co-author; Angot and Feinberg had left the group
   year: 2025
   url: https://doi.org/10.5194/gmd-18-2747-2025
 
