@@ -2,6 +2,11 @@
 # Fields: title, citation (authors. year. journal, volume, pages), year, url (main link),
 # optional: more_links (list of {label, url}), news (press coverage URL), featured: true (show on home page).
 
+- title: "Regionally Representative Observations Reveal Coupled Influence of Meteorology and Surface Exchange on Atmospheric Mercury Variability"
+  citation: "E. M. Roy, D. A. Gay, and N. E. Selin. 2026. Environmental Science & Technology, published online 10 December 2026."
+  year: 2026
+  url: https://doi.org/10.1021/acs.est.6c08301
+
 - title: "Spatially Distributed Air Quality and Health Impacts of Data Center Electricity Demand in the United States"
   citation: "Y. Chen, S. Wang, J. R. L. Senga, A. S. White, A. Y. H. Wong, L. M. Freese, M. L. Bell, and N. E. Selin. 2026. Environmental Research Letters 21(21), 214046."
   year: 2026
