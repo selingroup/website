@@ -16,6 +16,7 @@ to `main`. **Most edits only touch files under `src/`, never templates or CSS.**
 |-----------------------------------|--------------------------------------------------|
 | Add/update a person               | `src/people/<first-last>.md`                     |
 | Add a publication                 | `src/_data/publications.yml` (add at the **top**) |
+| Add a preprint                    | `src/_data/preprints.yml` (move to publications.yml once published) |
 | Add a news item                   | `src/news/YYYY-MM-DD-short-slug.md`              |
 | Research page text                | `src/research.md`                                |
 | Join Us / prospective students    | `src/join.md`                                    |

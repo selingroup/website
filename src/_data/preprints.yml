@@ -1,0 +1,17 @@
+# Preprints (not yet peer reviewed), shown above 2026 on the Publications page. Newest first.
+# Same fields as publications.yml. When a preprint is published, move it to publications.yml.
+
+- title: "FASTMIP-CMIP7: A Coordinated Multi-Emulator Ensemble for Rapid, Spatially Resolved Climate Projections Under CMIP7 Scenarios"
+  citation: "S. Schöngart, M. Sandstad, C. B. Womack, N. Schwind, M. Dewey, S. Bouabid, N. Meinshausen, V. Kain, D. Hooke, C. Smith, J. Kikstra, A. Högner, E. Byers, C. D. Jones, E. Burke, R. Langer, C. Mathison, Y. Quilcaille, B. M. Sanderson, C.-F. Schleussner, N. E. Selin, M. Windisch, and S. I. Seneviratne. 2026. EGUsphere [preprint], posted 16 November 2026."
+  year: 2026
+  url: https://doi.org/10.5194/egusphere-2026-6328
+
+- title: "Radiative and Dynamical Controls on the Land-Ocean Warming Contrast in Climate Models"
+  citation: "P. Giani, A. M. Fiore, R. Ferrari, P. A. O'Gorman, V. T. Cooper, and N. E. Selin. 2026. arXiv:2609.03658 [physics.ao-ph], posted 3 September 2026."
+  year: 2026
+  url: https://arxiv.org/abs/2609.03658
+
+- title: "Assessing Spatially Explicit Sensitivities to Scenario Uncertainty Through Climate Emulation"
+  citation: "C. B. Womack, S. Bouabid, X. Gao, J. Morris, C. A. Schlosser, G. R. Flierl, and N. E. Selin. 2026. ESS Open Archive [preprint], posted 31 August 2026."
+  year: 2026
+  url: https://doi.org/10.22541/essoar.15008111
