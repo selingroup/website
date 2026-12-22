@@ -2,8 +2,14 @@
 # Fields: title, citation (authors. year. journal, volume, pages), year, url (main link),
 # optional: more_links (list of {label, url}), news (press coverage URL), featured: true (show on home page).
 
+- title: "Filling Gaps in the Global Atmospheric Monitoring of Gaseous Elemental Mercury"
+  citation: "F. Wania, X. Yin, M. I. Quant, A. Feinberg, N. Szponar, B. A. Bergquist, B. Gevao, M. F. Andrade, B. H. Aristizabal, A. de Azevedo, C. E. Calleja-Amador, P. Chakraborty, D. C. Evers, F. Roa-Gutierrez, K. S. B. Miglioranza, C. I. Moreno R., K. Nason, B. Pokhrel, K. Pozo, N. E. Selin, L. Wang, Y. Zavala, Q. Zhang, X. Wang, and G. Fillmann. 2026. Proceedings of the National Academy of Sciences (PNAS) 123(52), e2607426123."
+  year: 2026
+  url: https://doi.org/10.1073/pnas.2607426123
+  not_members: ["A. Feinberg"]   # only N. E. Selin bolded on this paper
+
 - title: "Regionally Representative Observations Reveal Coupled Influence of Meteorology and Surface Exchange on Atmospheric Mercury Variability"
-  citation: "E. M. Roy, D. A. Gay, and N. E. Selin. 2026. Environmental Science & Technology, published online 10 December 2026."
+  citation: "E. M. Roy, D. A. Gay, and N. E. Selin. 2026. Environmental Science & Technology 60(50), 36328–36338."
   year: 2026
   url: https://doi.org/10.1021/acs.est.6c08301
 

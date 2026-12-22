@@ -6,9 +6,7 @@ to `main`. **Most edits only touch files under `src/`, never templates or CSS.**
 
 ## Pending checks — remind Noelle at the start of any site update
 
-- [ ] **Roy, Gay & Selin (2026), ES&T, doi:10.1021/acs.est.6c08301** — added 15 Dec 2026 as
-  "published online" with no volume/pages. Check Crossref for volume, issue and pages, then
-  update both `src/_data/publications.yml` and the CV (#136, Word + PDF). Delete this item once done.
+(none right now)
 
 ## Where things live
 
