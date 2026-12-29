@@ -108,6 +108,16 @@ export default function (eleventyConfig) {
     return out + esc(citation.slice(pos));
   });
 
+  // Italicize journal names (listed in src/_data/journals.yml) in already-escaped citation HTML.
+  // Longest names are tried first, so "Science Advances" wins over "Science". Only the first match is styled.
+  let journalRe;
+  eleventyConfig.addFilter("italicJournals", function (html, journals) {
+    if (!journals || !journals.length) return html;
+    journalRe ??= new RegExp("(?<![\\w-])(" + [...journals].sort((a, b) => b.length - a.length)
+      .map((j) => reEsc(esc(j))).join("|") + ")(?![\\w])");
+    return html.replace(journalRe, "<em>$1</em>");
+  });
+
 
   // Subscript chemical formulas in page text: CO2, CH4, PM2.5 (NOx is left as is).
   // Runs on every HTML page, only on visible text (not inside tags, <title>, <script> or <style>).

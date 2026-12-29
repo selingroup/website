@@ -37,7 +37,7 @@ title: Home
       <div class="section-head"><h2>Recent publications</h2><a href="/publications/">All publications →</a></div>
       <ul class="pub-mini">
         {% for p in publications | limit(4) %}
-        <li><a href="{{ p.url }}">{{ p.title }}</a><span class="muted">{{ p.citation | boldMembers(collections.people, p.not_members) | safe }}</span></li>
+        <li><a href="{{ p.url }}">{{ p.title }}</a><span class="muted">{{ p.citation | boldMembers(collections.people, p.not_members) | italicJournals(journals) | safe }}</span></li>
         {% endfor %}
       </ul>
     </div>

@@ -15,7 +15,7 @@ permalink: /publications/
       {% for p in preprints %}
       <li class="pub">
         <p class="pub-title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
-        <p class="pub-cite">{{ p.citation | boldMembers(collections.people, p.not_members) | safe }}</p>
+        <p class="pub-cite">{{ p.citation | boldMembers(collections.people, p.not_members) | italicJournals(journals) | safe }}</p>
         {% if p.more_links or p.news %}<p class="pub-extra">{% for l in p.more_links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}{% if p.news %}<a href="{{ p.news }}">In the news</a>{% endif %}</p>{% endif %}
       </li>
       {% endfor %}
@@ -29,7 +29,7 @@ permalink: /publications/
       {% for p in g.items %}
       <li class="pub">
         <p class="pub-title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
-        <p class="pub-cite">{{ p.citation | boldMembers(collections.people, p.not_members) | safe }}</p>
+        <p class="pub-cite">{{ p.citation | boldMembers(collections.people, p.not_members) | italicJournals(journals) | safe }}</p>
         {% if p.more_links or p.news %}<p class="pub-extra">{% for l in p.more_links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}{% if p.news %}<a href="{{ p.news }}">In the news</a>{% endif %}</p>{% endif %}
       </li>
       {% endfor %}
